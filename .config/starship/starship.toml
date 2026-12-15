@@ -16,10 +16,26 @@ $git_metrics\
 
 [▟](fg:g bg:b)\
 $c\
+$cpp\
+$golang\
 $rust\
 $nodejs\
 $java\
+$kotlin\
+$scala\
 $python\
+$ruby\
+$php\
+$lua\
+$dart\
+$dotnet\
+$elixir\
+$haskell\
+$ocaml\
+$zig\
+$swift\
+$perl\
+$julia\
 
 [▛](fg:g)\
 $cmd_duration\
@@ -47,6 +63,7 @@ format = '[ $symbol]($style)'
 [os.symbols]
 Windows = "󰍲 "
 Linux = "󰌽 "
+Arch = "󰣇 "
 
 [username]
 show_always = false
@@ -98,7 +115,7 @@ format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
 [java]
 symbol = ""
 style = "bg:g"
-format = '[[ $symbol (Java v$version) ](fg:text bg:g)]($style)'
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
 
 [rust]
 symbol = ""
@@ -110,6 +127,86 @@ symbol = ""
 style = "bg:g"
 format = '[[ $symbol ($version) (\($virtualenv\)) ](fg:text bg:g)]($style)'
 
+
+[cpp]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[golang]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[ruby]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[php]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[lua]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[kotlin]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[scala]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[dart]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[dotnet]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[elixir]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[haskell]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[ocaml]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[zig]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[swift]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[perl]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
+
+[julia]
+symbol = " "
+style = "bg:g"
+format = '[[ $symbol ($version) ](fg:text bg:g)]($style)'
 ##########
 # [TIME] #
 ##########
@@ -127,7 +224,7 @@ format = '[[ t = $time ](fg:text bg:r)]($style)'
 [cmd_duration]
 disabled = false
 show_milliseconds = true
-format = " ⯌ $duration"
+format = "  $duration"
 style = "fg:text"
 show_notifications = true
 min_time_to_notify = 45000
@@ -140,11 +237,11 @@ disabled = false
 ###############
 [character]
 disabled = false
-success_symbol = '[✎](fg:g)'
+success_symbol = '[](fg:g)'
 error_symbol = '[✗](fg:r)'
-vimcmd_symbol = '[⟀](fg:g)'
-vimcmd_replace_one_symbol = '[⟀](italic fg:g)'
-vimcmd_replace_symbol = '[⟀](italic fg:g)'
-vimcmd_visual_symbol = '[⟀](italic fg:g)'
+vimcmd_symbol = '[](fg:g)'
+vimcmd_replace_one_symbol = '[](italic fg:g)'
+vimcmd_replace_symbol = '[](italic fg:g)'
+vimcmd_visual_symbol = '[](italic fg:g)'
 
 
