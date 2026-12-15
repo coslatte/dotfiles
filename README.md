@@ -1,27 +1,21 @@
 # dotfiles
 
-My config stuff.
+my configs stuff.
 
-## WindowsTerminal schema
+## Windows Terminal
 
-This includes the following settings on:
+includes Windows Terminal, some QoL and PowerShell configs.
 
-- WindowsTerminal
-- Starship
-- PowerShell
-
-![WindowsTerminal](assets/WindowsTerminalLookAlike.jpg)
+![Windows Terminal](assets/WindowsTerminalLookAlike.jpg)
 
 ## Starship
 
-Two variants of the same prompt:
+two variants:
 
-- `.config/starship/starship.toml`: default fixed RGB palette.
-- `.config/starship/starship-omarchy.toml`: same layout using ANSI colors
-  (`red`, `green`, `blue`, `black`/background, `white`/foreground), so it follows
-  the active Omarchy theme's terminal palette automatically.
+- `.config/starship/starship.toml` -- fixed RGB palette.
+- `.config/starship/starship-omarchy.toml` -- for Omarchy: follows the active theme.
 
-Copy the chosen file to `~/.config/starship.toml`. Glyphs are Nerd Font
-glyphs covered by both JetBrainsMono Nerd Font and FiraCode Nerd Font.
+> copy the chosen file to `~/.config/starship.toml`.
 
+![Starship RGB](assets/StarshipRGB.png)
 ![Starship Omarchy](assets/StarshipOmarchy.png)
