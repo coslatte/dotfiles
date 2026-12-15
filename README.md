@@ -23,3 +23,5 @@ Two variants of the same prompt:
 
 Copy the chosen file to `~/.config/starship.toml`. Glyphs are Nerd Font
 glyphs covered by both JetBrainsMono Nerd Font and FiraCode Nerd Font.
+
+![Starship Omarchy](assets/StarshipOmarchy.png)
